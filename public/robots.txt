@@ -1,0 +1,31 @@
+# robots.txt - Child MBTI Japanese Version
+
+User-agent: *
+Allow: /
+Allow: /ads.txt
+
+# Google AdSense crawlers explicitly allowed
+User-agent: Googlebot
+Allow: /
+
+User-agent: AdsBot-Google
+Allow: /
+
+User-agent: Mediapartners-Google
+Allow: /
+
+# Yahoo Japan crawler
+User-agent: Y!J-BRW
+Allow: /
+
+# Sitemap location
+Sitemap: https://jp.childmbti.com/sitemap.xml
+
+# Important pages for crawling
+Allow: /survey
+Allow: /result/*
+
+# Restrict crawling of files/directories
+Disallow: /api/
+Disallow: /_next/
+Disallow: /.well-known/

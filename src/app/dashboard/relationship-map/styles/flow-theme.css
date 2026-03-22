@@ -1,0 +1,92 @@
+/* React Flow Dark Theme for MBTI Relationship Map */
+.react-flow {
+  --xy-background-color: transparent;
+}
+
+.react-flow__renderer {
+  background: transparent !important;
+}
+
+/* MiniMap */
+.react-flow__minimap {
+  background: rgba(255, 255, 255, 0.04) !important;
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 12px !important;
+  overflow: hidden;
+}
+
+.react-flow__minimap-mask {
+  fill: rgba(0, 0, 0, 0.5) !important;
+}
+
+/* Controls */
+.react-flow__controls {
+  background: rgba(255, 255, 255, 0.06) !important;
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 12px !important;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3) !important;
+}
+
+.react-flow__controls button {
+  background: transparent !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+  fill: rgba(255, 255, 255, 0.7) !important;
+  width: 32px !important;
+  height: 32px !important;
+}
+
+.react-flow__controls button:hover {
+  background: rgba(255, 255, 255, 0.12) !important;
+}
+
+.react-flow__controls button:last-child {
+  border-bottom: none !important;
+}
+
+.react-flow__controls button svg {
+  fill: rgba(255, 255, 255, 0.7) !important;
+}
+
+/* Background dots */
+.react-flow__background {
+  opacity: 0.4;
+}
+
+/* Remove default node styling */
+.react-flow__node {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+  width: auto !important;
+  font-size: inherit !important;
+}
+
+.react-flow__node.selected {
+  box-shadow: none !important;
+}
+
+/* Edge animation */
+@keyframes flowDash {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+
+.animated-edge {
+  animation: flowDash 1.5s linear infinite;
+}
+
+/* Attribution hide */
+.react-flow__attribution {
+  display: none !important;
+}
+
+/* Edges */
+.react-flow__edge-path {
+  stroke-linecap: round;
+}
